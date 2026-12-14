@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="TLKandroidavto"></p>
+<p align="center"><img src="docs/icon.png" width="128" alt="TLKavto"></p>
 
-# TLKandroidavto
+# TLKavto
 
 На телефоне приложение называется **TLK Авто**.
 
@@ -9,7 +9,7 @@
 Как только телефон подключается к машине, приходит **последний пост**, а дальше **каждый новый** с задержкой
 около 2 секунд. Машина может прочитать пост вслух, чтобы не отвлекаться от дороги.
 
-**[⬇️ Скачать последнюю версию (APK)](https://github.com/Masterneoweb/TLKandroidavto/releases/latest)**
+**[⬇️ Скачать последнюю версию (APK)](https://github.com/Masterneoweb/TLKavto/releases/latest)**
 
 ---
 
@@ -40,8 +40,8 @@
 ### 1. Скачайте и установите APK
 
 1. Откройте на телефоне страницу
-   **[Releases](https://github.com/Masterneoweb/TLKandroidavto/releases/latest)** и нажмите на файл
-   `TLKandroidavto-….apk` в разделе **Assets**.
+   **[Releases](https://github.com/Masterneoweb/TLKavto/releases/latest)** и нажмите на файл
+   `TLKavto-….apk` в разделе **Assets**.
 2. Когда файл скачается, откройте его (из уведомления о загрузке или в приложении «Файлы» → «Загрузки»).
 3. Android спросит, можно ли устанавливать приложения из этого источника (браузера, Telegram или файлового менеджера).
    Нажмите **«Настройки»**, включите **«Разрешить из этого источника»** и вернитесь назад.
@@ -181,7 +181,7 @@ APK появится в `app/build/outputs/apk/release/`. Без ключа по
 2. Соберите: `./gradlew assembleRelease`. Ключ подписи берётся из `signing/keystore.properties`.
    Папки `signing/` нет в репозитории, она есть только у владельца.
 3. Создайте на GitHub **Release** с тегом `v1.2` (как `versionName`, с буквой `v`) и приложите
-   APK с именем `TLKandroidavto-1.2.apk`.
+   APK с именем `TLKavto-1.2.apk`.
 4. Установленные приложения увидят обновление в течение 12 часов или сразу при открытии.
 
 **Ключ подписи нельзя терять.** Без него новые версии не встанут поверх старых, и всем придётся

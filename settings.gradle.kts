@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "TLKandroidavto"
+rootProject.name = "TLKavto"
 include(":app")
