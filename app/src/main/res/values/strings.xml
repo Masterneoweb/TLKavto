@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TLKandroidavto</string>
+    <string name="app_name">TLK Авто</string>
     <string name="channel_label">Telegram-канал (открытый)</string>
     <string name="channel_hint">\@channel или https://t.me/channel</string>
     <string name="interval_label">Проверять каждые, секунд (2–3600)</string>
