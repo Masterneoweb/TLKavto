@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Ключ подписи и пароли — никогда в git
+signing/
+*.keystore
+*.jks
+keystore.properties
+# Собранные APK выкладываются в GitHub Releases, не в репозиторий
+*.apk

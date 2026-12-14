@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TLKandroidavto</string>
+    <string name="channel_label">Telegram-канал (открытый)</string>
+    <string name="channel_hint">\@channel или https://t.me/channel</string>
+    <string name="interval_label">Проверять каждые, секунд (2–3600)</string>
+    <string name="btn_start">Включить (ждать Android Auto)</string>
+    <string name="btn_stop">Выключить</string>
+    <string name="btn_test">Показать последний пост сейчас</string>
+    <string name="btn_battery">Не ограничивать в фоне (батарея)</string>
+    <string name="help">Включите один раз. Приложение будет ждать подключения Android Auto: сразу пришлёт последний пост канала, а дальше каждый новый. Старые посты не приходят. После отключения от машины проверки останавливаются. Кнопка про батарею нужна, чтобы телефон не усыплял приложение.</string>
+</resources>
