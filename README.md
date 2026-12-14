@@ -11,6 +11,19 @@
 
 **[⬇️ Скачать последнюю версию (APK)](https://github.com/Masterneoweb/TLKavto/releases/latest)**
 
+## Как это выглядит
+
+<p align="center">
+  <img src="docs/screenshots/car-1.jpg" width="260" alt="Новый пост TLk News на экране Android Auto">
+  <img src="docs/screenshots/car-2.jpg" width="260" alt="Пост поверх музыки, кнопка «Прослушать»">
+</p>
+<p align="center">
+  <img src="docs/screenshots/home.jpg" width="200" alt="Значок TLK Авто на телефоне">
+  <img src="docs/screenshots/app.jpg" width="200" alt="Экран настроек приложения">
+</p>
+
+Новый пост всплывает поверх музыки. **«Прослушать»** — машина прочитает его вслух.
+
 ---
 
 ## Что умеет
